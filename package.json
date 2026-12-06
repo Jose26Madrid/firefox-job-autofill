@@ -1,0 +1,15 @@
+{
+  "name": "firefox-job-autofill",
+  "version": "0.1.5",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "fixture": "node tests/serve-fixture.mjs",
+    "lint": "web-ext lint --ignore-files .pnpm-store/**",
+    "build": "web-ext build --overwrite-dest --ignore-files .pnpm-store/** AGENTS.md README.md package.json pnpm-lock.yaml tests/**"
+  },
+  "devDependencies": {
+    "web-ext": "10.9.0"
+  }
+}
+

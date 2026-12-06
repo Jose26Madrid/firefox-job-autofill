@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>Candidatura de prueba</title>
+<h1>Candidatura de prueba</h1>
+<form id="application">
+  <p><label for="name">Nombre</label> <input id="name" name="firstName" autocomplete="given-name"></p>
+  <p><label>Correo <input name="email" type="email" autocomplete="email"></label></p>
+  <p><span id="phone-label">Teléfono</span> <input name="phone" type="tel" aria-labelledby="phone-label"></p>
+  <p><label>País <select name="country"><option value="">Selecciona un país</option><option>España</option></select></label></p>
+  <p><label>Ciudad <select name="city" disabled><option>Selecciona primero un país</option></select></label></p>
+  <p><label>Nota <textarea name="note"></textarea></label></p>
+  <p><label>Años de experiencia con Kubernetes <input name="kubernetesYears" type="number" min="0"></label></p>
+  <p><label>Disponibilidad de incorporación <select name="availability"><option value="">Selecciona un plazo</option><option value="two-weeks">Dos semanas</option></select></label></p>
+  <p><label>Referencia <input name="reference" readonly value="FICTICIA"></label></p>
+  <p hidden><label>Campo oculto <input name="hiddenField"></label></p>
+  <p style="opacity: 0"><label>Campo transparente <input name="transparentField"></label></p>
+  <p><label>Contraseña <input name="password" type="password"></label></p>
+  <p><label>IBAN <input name="iban"></label></p>
+  <p><label>Currículum <input name="resume" type="file"></label></p>
+  <input type="hidden" name="technical">
+</form>
+<p><input aria-label="Perfil de LinkedIn" type="url" name="linkedin"></p>
+
+<h2>Formulario con nombres técnicos como los de Métrica</h2>
+<form id="structured-application">
+  <p>Nombre <input name="talent_community_sign[name]" type="text"></p>
+  <p>Apellidos <input name="talent_community_sign[lastName]" type="text"></p>
+  <p>Teléfono <input name="talent_community_sign[phone]" type="tel"></p>
+  <p>LinkedIn <input name="talent_community_sign[linkedin]" type="text"></p>
+  <p>Código postal <input name="talent_community_sign[address][postalCode]" type="text"></p>
+  <p>Calle <input name="talent_community_sign[address][address]" type="text"></p>
+</form>
+<h2>Formulario con etiquetas visibles sin asociación HTML</h2>
+<form id="visual-label-application">
+  <p>Nombre <input name="field_a1"></p>
+  <div><span>Apellidos *</span><div><input name="field_a2"></div></div>
+  <p><span hidden>Teléfono</span><span>Correo electrónico</span> <input name="field_a3"></p>
+  <p><span>Nombre</span> <span>Apellidos</span> <input name="field_a4"></p>
+  <p><span>Cuenta bancaria</span> <input name="fullName"></p>
+</form>
+</html>

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Firefox Job Autofill",
+  "version": "0.1.5",
+  "description": "Asistente para formularios de candidatura.",
+  "permissions": ["activeTab", "scripting", "storage", "menus"],
+  "optional_host_permissions": ["*://*/*"],
+  "background": { "scripts": ["src/background.js"] },
+  "action": {
+    "default_title": "Firefox Job Autofill",
+    "default_icon": "icons/circle.svg",
+    "default_popup": "popup/activate.html"
+  },
+  "icons": { "32": "icons/circle.svg" },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "firefox-job-autofill@jose26madrid.github.io",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
