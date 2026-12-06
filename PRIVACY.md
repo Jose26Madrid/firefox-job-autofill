@@ -1,8 +1,8 @@
-# Privacy Policy — Firefox Job Autofill
+# Privacy Policy — Job Autofill
 
 ## Data storage
 
-Firefox Job Autofill stores personal information and previously entered application form answers locally using the Firefox extension storage API.
+Job Autofill stores personal information and previously entered application form answers locally using the Firefox extension storage API.
 
 ## Data usage
 

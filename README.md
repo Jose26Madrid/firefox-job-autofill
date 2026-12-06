@@ -1,4 +1,4 @@
-# Firefox Job Autofill
+# Job Autofill
 
 Extensión para reutilizar datos de perfil en páginas de candidatura autorizadas. Usa un círculo en la barra de herramientas de Firefox.
 
@@ -43,7 +43,7 @@ El paquete se genera en `web-ext-artifacts/`. Para cargarlo temporalmente, abre 
 
 ## Prueba en una candidatura
 
-1. Abre la página con el formulario. Desde el menú de extensiones de Firefox, fija **Firefox Job Autofill** a la barra si el círculo no aparece allí.
+1. Abre la página con el formulario. Desde el menú de extensiones de Firefox, fija **Job Autofill** a la barra si el círculo no aparece allí.
 2. Con la candidatura en la pestaña activa, pulsa el círculo gris y elige **Activar y rellenar con lo guardado**. Acepta el permiso de Firefox si aparece. Los valores compatibles que ya estén escritos se guardan en Firefox y los campos vacíos con respuesta guardada se rellenan en ese mismo paso.
 3. Si el perfil está vacío, el círculo rojo no rellena nada. Completa a mano el nombre y el correo, y sal de cada campo para guardar su valor.
 4. Recarga la página y pulsa el círculo. Los datos guardados se rellenan aunque falten otras respuestas. Completa los demás campos compatibles y vuelve a comprobar el estado.

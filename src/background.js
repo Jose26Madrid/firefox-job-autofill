@@ -49,7 +49,7 @@ browser.menus.onClicked.addListener(async (info, tab) => {
       const { saved } = await activatePage(tab.id, url);
       await browser.action.setTitle({
         tabId: tab.id,
-        title: saved ? 'Firefox Job Autofill · Campos guardados: ' + saved : 'Firefox Job Autofill · No hay campos compatibles rellenados',
+        title: saved ? 'Job Autofill · Campos guardados: ' + saved : 'Job Autofill · No hay campos compatibles rellenados',
       });
     } else if (info.menuItemId === disableMenu) {
       await browser.storage.local.remove(key);
@@ -63,7 +63,7 @@ browser.menus.onClicked.addListener(async (info, tab) => {
       await setState(tab.id, 'inactive');
     }
   } catch {
-    await browser.action.setTitle({ tabId: tab.id, title: 'Firefox Job Autofill · No se pudo cambiar la activación' }).catch(() => {});
+    await browser.action.setTitle({ tabId: tab.id, title: 'Job Autofill · No se pudo cambiar la activación' }).catch(() => {});
   }
 });
 

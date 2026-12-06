@@ -1,6 +1,6 @@
 # Instrucciones del proyecto
 
-- Desarrolla Firefox Job Autofill como una extensión genérica para formularios de candidatura. Usa JavaScript, HTML, CSS, Manifest V3, browser.storage.local, pnpm y web-ext. Evita frameworks, dependencias innecesarias, Docker, servicios externos y APIs de IA.
+- Desarrolla Job Autofill como una extensión genérica para formularios de candidatura. Usa JavaScript, HTML, CSS, Manifest V3, browser.storage.local, pnpm y web-ext. Evita frameworks, dependencias innecesarias, Docker, servicios externos y APIs de IA.
 - Inspecciona el estado de Git, la estructura y las herramientas antes de cambiar archivos. El repositorio está en Windows y también es accesible desde WSL2. Firefox se ejecuta en Windows.
 - Trabaja en un único paso acordado. Explica su objetivo y los archivos afectados antes de editar. Limita los cambios al paso y actualiza la documentación correspondiente.
 - Muestra los comandos de validación y sus resultados. Distingue las comprobaciones automatizadas de las manuales en Firefox e indica qué quedó pendiente. Propón un mensaje de commit descriptivo en inglés y espera confirmación antes del siguiente paso.
